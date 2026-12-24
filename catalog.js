@@ -1,3 +1,4 @@
+import {EXTRA_GODS,EXTRA_ACTIONS,EXTRA_VOUCHERS} from './expansion.js?v=26';
 export const ENHANCEMENTS={
  bonus:{name:'Bonus',text:'+12 Chips every time this die scores, including retriggers.'},
  mult:{name:'Mult',text:'+2 Mult every time this die scores, including retriggers.'},
@@ -69,7 +70,8 @@ export const GODS=[
  {id:'portrait',name:'The Portrait',symbol:'♕',color:'gold',price:6,text:'The first Crowned scoring die gives ×2 Mult every time it scores, including retriggers. Crowned means the top two natural faces: 5–6 on d6, 3–4 on d4.'},
  {id:'beacon',name:'The Beacon',symbol:'✦',color:'teal',price:5,text:'The first selected scoring die adds +2 Mult every time it scores, including retriggers. Die-scoring Gods fire in rack order.'},
  {id:'tribune',name:'The Tribune',symbol:'Ⅲ',color:'violet',price:10,rarity:'rare',text:'Every Crowned scoring die gives ×1.5 Mult each time it scores, including retriggers.'},
- {id:'conductor',name:'The Conductor',symbol:'≋',color:'red',price:11,rarity:'rare',text:'At this position, retrigger every Crowned scoring die once, replaying its eligible scoring effects. No recursive retrigger chains.'}
+ {id:'conductor',name:'The Conductor',symbol:'≋',color:'red',price:11,rarity:'rare',text:'At this position, retrigger every Crowned scoring die once, replaying its eligible scoring effects. No recursive retrigger chains.'},
+ ...EXTRA_GODS
 ];
 export const ACTIONS=[
  {"id": "enhance-bonus", "name": "Bonus Engraving", "symbol": "✦", "color": "gold", "price": 4, "text": "Permanently give one selected die the Bonus Engraving enhancement. Replaces its current enhancement. +12 Chips per trigger."},
@@ -108,7 +110,8 @@ export const ACTIONS=[
  {id:'spotroll',name:'Spot Roll',symbol:'⚄',color:'teal',price:3,text:'Roll one selected die again for free, even if held. Its permanent color lock still applies. Counts as a reroll for Gods.'},
  {id:'haunt',name:'Haunt',symbol:'☽',color:'violet',price:4,ritual:true,rarity:'uncommon',text:'Ritual: permanently multiply one selected die’s pip and permanent bonus Chips by 1.5, rounded down each trigger. Cannot Haunt the same die twice. Haunted Bones shops only.'},
  {id:'radiance',name:'Radiance',symbol:'✦',color:'gold',price:4,ritual:true,rarity:'uncommon',text:'Ritual: pay an additional $4 when used. One selected die permanently adds +2 Mult each time it scores, including retriggers. Haunted Bones shops only.'},
- {id:'severance',name:'Severance',symbol:'✂',color:'red',price:5,ritual:true,rarity:'rare',text:'Ritual: sacrifice your rightmost God without sale income. Every remaining die permanently gains +12 Chips. No die selection needed. Haunted Bones shops only.'}
+ {id:'severance',name:'Severance',symbol:'✂',color:'red',price:5,ritual:true,rarity:'rare',text:'Ritual: sacrifice your rightmost God without sale income. Every remaining die permanently gains +12 Chips. No die selection needed. Haunted Bones shops only.'},
+ ...EXTRA_ACTIONS
 ];
 
 export const VOUCHERS=[
@@ -132,7 +135,8 @@ export const VOUCHERS=[
  {id:'runmanual',name:'Trail Permit',symbol:'↗',color:'teal',price:9,max:1,rarity:'uncommon',text:'Every Run gains +4 Chips before Gods fire.'},
  {id:'sealgrant',name:'Seal Commission',symbol:'●',color:'gold',price:9,max:1,rarity:'uncommon',text:'Each permanently color-locked scoring die adds +3 Chips before Gods. Washes alone do not count.'},
  {id:'wildgrant',name:'Wildlife Grant',symbol:'✺',color:'red',price:9,max:1,rarity:'uncommon',text:'Each scoring die without a permanent color lock adds +2 Chips before Gods, even under palette overrides.'},
- {id:'bargainrefresh',name:'Market Pass',symbol:'↻',color:'gold',price:10,max:1,rarity:'uncommon',text:'Shop refreshes cost $1 less, minimum $1. Refresh prices still rise by $1 per use and reset each market.'}
+ {id:'bargainrefresh',name:'Market Pass',symbol:'↻',color:'gold',price:10,max:1,rarity:'uncommon',text:'Shop refreshes cost $1 less, minimum $1. Refresh prices still rise by $1 per use and reset each market.'},
+ ...EXTRA_VOUCHERS
 ];
 export function rarityOf(item){return item.rarity||'common';}
 export function weightOf(item){return item.weight??({common:5,uncommon:2.5,rare:1,legendary:.35}[rarityOf(item)]);}

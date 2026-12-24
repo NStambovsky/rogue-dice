@@ -1,4 +1,4 @@
-import {preview,targetForState,GODS,crowned} from './engine.js?v=24';
+import {preview,targetForState,GODS,crowned} from './engine.js?v=26';
 import {createPresenter} from './presentation.js?v=20';
 import {createPractice,playPracticePair,rerollPractice,playPracticeTriplet,buyPractice,nextPracticeRound,playPracticeCombo} from './tutorial-model.js?v=24';
 const $=id=>document.getElementById(id),node=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};

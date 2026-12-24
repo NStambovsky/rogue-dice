@@ -15,7 +15,7 @@ Retriggers repeat all four effects; Lucky rolls fresh chances each trigger. Taxm
 
 Eight supporting Gods are in the collection: Engraver (+6 Chips per enhanced die), Collector (+2 Mult per different buff), Foundry (+8 more Chips per Bonus trigger), Cantor (+1 more Mult per Mult trigger), Clover (Lucky chances 40% / 20%), Glasswarden (12.5% shatter chance), Glazier (Glass triggers ×1.5 extra Mult) and Reliquary (retrigger first enhanced die once at its rack position).
 
-Select a die to read its buff, or open Help → Card collection → Enhancements. All 64 Gods and 36 actions can be inspected in the collection.
+Select a die to read its buff, or open Help → Card collection → Enhancements. All 114 Gods and 56 actions can be inspected in the collection.
 
 
 Start with **four six-sided dice** drawn from four original colors: **red, black, blue, and gold**. Your tray may eventually grow to eight dice, but you may submit **at most four dice per scoring hand**. Extra dice improve your choices, not the submission limit.
