@@ -20,7 +20,7 @@ Eight new Gods: Engraver, Foundry, Cantor, Clover, Glasswarden, Glazier, Collect
 - Highest Die fallback if no other legal hand exists, with intentionally weak +2 Chips / +0.25 Mult Studies.
 - Pure Run, Prism Run, and Twin Pacts combo bonuses, using existing Run/Two Pair Studies and Gods.
 - Automatic selection of the strongest qualifying hand and legal subset search.
-- 64 Dice Gods, 21 vouchers, and 36 action cards.
+- 114 Dice Gods, 41 vouchers, and 56 action cards.
 - Smaller five-offer markets with one randomized Study and recent-offer cooldowns. Foresight can add one God option.
 - Weighted legendary extra-die offers, first available after Ante 1, with higher and escalating costs.
 - Exact numerical odds for trays of 4–8, optimal-hold odds for 0–3 dedicated rerolls, fixed-color combo odds, and exact three-hand shared-reroll opening-round checks underpin scores. See [BALANCE.md](BALANCE.md); reproduce with `npm run balance`.
@@ -116,3 +116,13 @@ Standard is the first selectable set and the default for fresh visitors: four or
 
 ## Hard Endless
 Hard victories can continue through a shop into Ante 9 without losing the build or collecting the final reward twice. Existing saved Hard wins qualify. Every Endless ante ends with a saved boss draw; the pool recycles after all twenty, avoiding immediate repeats. Ante bases after 8 use `14000 * 2^(n + n*(n-1)/16)`, where n=ante-8. Stage factors are 1/1.3/1.8. Original 24-round targets and Casual remain unchanged. Targets saturate at 1e300 for numerical safety. The rolling Stakes map shows nearby future antes; scores >=1e9 use scientific notation.
+
+### Open Market mode
+
+Choose Open Market in New run with any dice set and the usual Best hand assist option. The shop has category tabs for the complete God, action, voucher and Study catalogs. Actions and Studies can be purchased repeatedly without refreshing. Owned Gods and capped vouchers leave the catalog; normal slot limits, palette exclusions and the eight-die limit still apply. Targets follow Hard with an additional ×1.35 per elapsed ante. After Ante 8, continue into Endless with the same catalog and build.
+
+Action cards can be sold for $1 during play or in shops in every mode. In Hard and Open Market Endless, numerical vouchers can be purchased beyond their campaign caps and their effects stack. Dice count, palette licenses and the one-time God resale upgrade retain their limits.
+
+### Catalog expansion and market search
+
+Adds 50 Gods, 20 action cards and 20 vouchers. The complete new catalog, prices and effects are documented in [CATALOG_EXPANSION.md](docs/CATALOG_EXPANSION.md). Open Market searches names, effects and item types across all categories; clearing search returns to the selected category. All mode targets are rounded to whole numbers after set and mode scaling. Schema 12 preserves existing builds and initializes new vouchers to zero. All additional numerical vouchers stack beyond two campaign levels in Endless. Prices and bonuses are initial balance settings, not a claim of equal strength across all builds.
